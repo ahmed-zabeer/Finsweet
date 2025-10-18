@@ -1,0 +1,198 @@
+/* ============ Google Fonts Link ============ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+/* ============ Common Css Links ============ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+}
+img {
+  vertical-align: middle;
+}
+ul,
+ol,
+li {
+  list-style: none;
+}
+a,
+span {
+  display: inline-block;
+  text-decoration: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span,
+a,
+p,
+ul,
+li,
+div,
+section,
+nav {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --white: #ffffff;
+  --royal_blue: #2405f2;
+  --dark_blue: #282938;
+  --grey: #f4f6fc;
+  --yellow: #fcd980;
+  --tint_blue: #1c1e53;
+  --accent: #eef4fa;
+  --poppins: 'Poppins', sans-serif;
+  --manrope: 'Manrope', sans-serif;
+}
+
+.heading1 {
+  font-family: var(--poppins);
+  font-size: 54px;
+  font-weight: 600;
+  line-height: 74px;
+}
+
+.heading2 {
+  font-family: var(--poppins);
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 64px;
+}
+
+.heading3 {
+  font-family: var(--poppins);
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 56px;
+}
+
+.heading4 {
+  font-family: var(--poppins);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 56px;
+}
+
+.heading5 {
+  font-family: var(--poppins);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 48px;
+}
+
+.heading6 {
+  font-family: var(--poppins);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 36px;
+}
+
+.label1 {
+  font-family: var(--poppins);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 32px;
+}
+
+.label2 {
+  font-family: var(--poppins);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.body1 {
+  font-family: var(--poppins);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 28px;
+}
+/* ============ Common Css Links ============ */
+
+/* ============ Contact Style Start ============ */
+#contactPart {
+  padding: 130px 0;
+}
+
+.contactWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: var(--grey);
+  padding: 58px 48px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  
+}
+
+/* Layout control */
+.contact__box.half-width {
+  width: calc(50% - 10px);
+}
+
+.contact__box.full-width {
+  width: 100%;
+}
+
+.contact__item {
+  width: 100%;
+  background-color: transparent;
+  border: 1px solid #28293869;
+  padding: 14px 16px;
+  border-radius: 8px;
+  color: black;
+  font-size: 14px;
+}
+
+.contact__item::placeholder {
+  color: #999;
+}
+
+.message-box {
+  min-height: 170px;
+  resize: vertical;
+}
+
+.contactBtn {
+  margin-top: 40px;
+  width: 100%;
+}
+
+.workBtn {
+  background-color: #282938;
+  color: white;
+  padding: 12px 32px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.contact__title {
+  margin-bottom: 15px;
+}
+
+.contact__summary {
+  padding: 0 354px;
+  margin-left: 45px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  color: ;
+}
+
+/* ============ Contact Style End ============ */

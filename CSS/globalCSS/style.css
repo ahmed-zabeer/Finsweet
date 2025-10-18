@@ -1,0 +1,571 @@
+/* ============ Google Fonts Link ============ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+/* ============ Common Css Links ============ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+}
+img {
+  vertical-align: middle;
+}
+ul,
+ol,
+li {
+  list-style: none;
+}
+a,
+span {
+  display: inline-block;
+  text-decoration: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span,
+a,
+p,
+ul,
+li,
+div,
+section,
+nav {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --white: #ffffff;
+  --royal_blue: #2405f2;
+  --dark_blue: #282938;
+  --grey: #f4f6fc;
+  --yellow: #fcd980;
+  --tint_blue: #1c1e53;
+  --accent: #eef4fa;
+  --poppins: 'Poppins', sans-serif;
+  --manrope: 'Manrope', sans-serif;
+}
+
+.heading1 {
+  font-family: var(--poppins);
+  font-size: 54px;
+  font-weight: 600;
+  line-height: 74px;
+}
+
+.heading2 {
+  font-family: var(--poppins);
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 64px;
+}
+
+.heading3 {
+  font-family: var(--poppins);
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 56px;
+}
+
+.heading4 {
+  font-family: var(--poppins);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 56px;
+}
+
+.heading5 {
+  font-family: var(--poppins);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 48px;
+}
+
+.heading6 {
+  font-family: var(--poppins);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 36px;
+}
+
+.label1 {
+  font-family: var(--poppins);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 32px;
+}
+
+.label2 {
+  font-family: var(--poppins);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.body1 {
+  font-family: var(--poppins);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 28px;
+}
+/* ============ Common Css Links ============ */
+
+/* ============ Navbar style Start ============ */
+.customeNav {
+  background-color: var(--tint_blue);
+}
+.customeNavItem {
+  color: #bbbbcb;
+  margin-right: 18px;
+}
+
+.customeNavItem:hover {
+  color: var(--white);
+}
+
+.customeActive {
+  color: var(--white);
+}
+
+.customeBtn {
+  padding: 14px 40px;
+  background-color: transparent;
+  border-radius: 41px;
+  border: 2px solid rgba(244, 246, 252, 0.2);
+  color: var(--white);
+  transition: all linear 0.3s;
+  margin-left: 94px;
+}
+
+.customeBtn:hover {
+  background-color: var(--yellow);
+  color: black;
+}
+/* ============ Navbar style End ============ */
+
+/* ============ Navbar style End ============ */
+#bannerPart {
+  padding: 146px 0 157px;
+  background-color: var(--tint_blue);
+}
+
+.customeHeading {
+  text-transform: capitalize;
+  color: var(--white);
+  margin-bottom: 24px;
+}
+
+.customeDetails {
+  text-transform: capitalize;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.workBtn {
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  padding: 16px 56px;
+  background-color: var(--yellow);
+  color: black;
+  border-radius: 30px;
+  border: none;
+  font-family: var(--manrope);
+}
+
+.customeBtn1 {
+  margin-top: 48px;
+  vertical-align: middle;
+  align-items: center;
+}
+
+.viewBtn {
+  text-transform: capitalize;
+  color: var(--white);
+}
+/* ============ Navbar style End ============ */
+
+/* ============ Banner style Start ============ */
+#workPart {
+  padding: 128px 0 160px;
+  background-color: var(--grey);
+}
+
+.workLeft__title {
+  color: var(--dark_blue);
+  text-transform: capitalize;
+}
+
+.workLeft__details {
+  color: var(--dark_blue);
+  opacity: 0.7;
+  text-transform: capitalize;
+}
+
+.workLeft__btn {
+  text-transform: capitalize;
+  color: var(--royal_blue);
+}
+
+.workRight__title {
+  margin-top: 16px;
+  text-transform: capitalize;
+  font-weight: 500;
+  font-size: 32px;
+  color: var(--tint_blue);
+}
+
+.workRight__description {
+  text-transform: capitalize;
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--tint_blue);
+  line-height: 28px;
+  opacity: 0.7;
+}
+
+/* ============ Banner Style End ============ */
+
+/* ============ Project Style Start ============ */
+#projectPart {
+  padding: 100px 0;
+  background-color: var(--white);
+}
+.projectHeading {
+  margin-bottom: 64px;
+}
+
+.headingBtn {
+  text-transform: capitalize;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--dark_blue);
+  vertical-align: middle;
+}
+
+.projectOverlay {
+  position: absolute;
+  left: -60%;
+  top: 0;
+  padding: 0 35px 76px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: linear-gradient(
+    329deg,
+    #1c1e53 -10.96%,
+    rgba(28, 30, 83, 0.42) 103.96%
+  );
+  cursor: pointer;
+  color: var(--white);
+  text-transform: capitalize;
+  transition: ease-in-out 1s;
+  opacity: 0;
+}
+
+.projectLeft:hover .projectOverlay {
+  left: 0;
+  opacity: 1;
+}
+
+.projectOverlay__summary {
+  font-family: var(--poppins);
+  opacity: 0.8;
+  line-height: 28px;
+  margin-top: 16px;
+  margin-bottom: 40px;
+}
+
+.projectBtn {
+  text-transform: capitalize;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--white);
+  vertical-align: middle;
+}
+
+.projectOverlay:hover .projectBtn {
+  color: var(--yellow);
+}
+
+.projectOverlay__title--modifier {
+  padding-right: 34px;
+}
+
+.projectOverlay2--modifier {
+  padding: 129px 36px 83px 55px;
+  left: 0;
+  top: -80%;
+  transition: ease-in-out 1s;
+}
+
+.projectRightCard2:hover .projectOverlay2--modifier {
+  left: 0;
+  top: 0;
+  opacity: 1;
+}
+
+.projectOverlay3--modifier {
+  padding: 129px 36px 83px 55px;
+  left: 120%;
+  transition: ease-in-out 1s;
+}
+
+.projectRightCard3:hover .projectOverlay3--modifier {
+  left: 0;
+  opacity: 1;
+}
+/* ============ Project Style End ============ */
+
+/* ============ Features Style Start ============ */
+#featuresPart {
+  padding: 100px 0;
+  background-color: var(--grey);
+}
+
+.featuresHeading {
+  margin-bottom: 40px;
+}
+
+.featuresBox {
+  background-color: var(--white);
+  height: 316px;
+  cursor: pointer;
+  transition: all linear 0.3s;
+}
+
+.featuresBox:hover {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 5px 8px;
+}
+
+.featuresBox__items {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 53px 48px;
+}
+
+.featuresBox__title {
+  color: var(--tint_blue);
+  margin-top: 22px;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.featuresBox__details {
+  color: rgba(40, 41, 56, 0.579);
+  font-weight: 400;
+  font-size: 14px;
+}
+/* ============ Features Style End ============ */
+
+/* ============ Client Style Start ============ */
+#clientPart {
+  padding: 127px 0;
+  background-color: var(--white);
+}
+
+.clientImg {
+  border-radius: 50%;
+  background-size: cover;
+}
+
+.clientTitle {
+  font-size: 12px;
+  font-weight: 500;
+  font-family: var(--poppins);
+  color: rgba(28, 30, 83, 0.59);
+}
+/* ============ Client Style End ============ */
+
+/* ============ frequently Style Start ============ */
+#frequentlyPart {
+  padding: 127px 0;
+  background-color: var(--white);
+}
+
+.frequently__number {
+  font-size: 24px;
+  font-weight: 500;
+  font-family: var(--poppins);
+  color: var(--royal_blue);
+}
+
+.frequently__title {
+  font-size: 22px;
+}
+
+
+
+.accordion-button:focus {
+  z-index: 3;
+  border-color: #86b7fe;
+  outline: 0;
+  box-sizing: none !important;
+  box-shadow: none;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: transparent !important;
+}
+
+
+
+/* Hide Bootstrap's default arrow */
+.accordion-button::after {
+  display: none !important;
+}
+
+/* Initially hide the minus icon */
+.icon-minus {
+  display: none;
+  color: black;
+}
+
+/* Show/Hide logic using Bootstrap classes */
+.accordion-button.collapsed .icon-plus {
+  display: inline;
+}
+
+.accordion-button.collapsed .icon-minus {
+  display: none;
+}
+
+.accordion-button:not(.collapsed) .icon-plus {
+  display: none;
+}
+
+.accordion-button:not(.collapsed) .icon-minus {
+  display: inline;
+}
+
+.accordion-button {
+  color: inherit;
+}
+
+.accordion-button h6 {
+  color: black !important; 
+}
+
+/* ============ frequently Style End ============ */
+
+/* ============ Form Style End ============ */
+#formPart {
+  padding: 127px 0;
+  background-color: var(--white);
+}
+
+.form__title {
+  background-color: var(--tint_blue);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 57px;
+}
+
+.form__search {
+  display: flex;
+  flex-direction: column;
+}
+
+.form__search input {
+  padding: 18px 311px 18px 32px;
+  background-color: transparent;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.form__search input::placeholder {
+  color: rgba(255, 255, 255, 0.635);
+}
+
+.formOverlay {
+  position: absolute;
+  left: -60%;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: linear-gradient(
+    329deg,
+    #1c1e53 -10.96%,
+    rgba(28, 30, 83, 0.42) 103.96%
+  );
+  cursor: pointer;
+  color: var(--white);
+  text-transform: capitalize;
+  transition: ease-in-out 1s;
+  opacity: 0;
+}
+
+.formLeft:hover .formOverlay {
+  left: 0;
+  opacity: 1;
+}
+
+.formOverlay__title {
+  position: absolute;
+  top: 50%;
+  padding: 0 15%;
+}
+
+.formDetails {
+  padding-top: 310px;
+}
+/* ============ Form Style End ============ */
+
+/* ============ Footer Style Start ============ */
+#footerPart {
+  padding: 127px 0;
+  background-color: var(--tint_blue);
+  height: 57.5vh;
+}
+
+.footerContact {
+  background-color: var(--yellow);
+  display: flex;
+  padding: 17px 37px;
+  margin-top: 60px;
+}
+
+.footerIcons {
+  font-size: 16px;
+  margin-bottom: 67px;
+  gap: 14px;
+}
+
+/* ============ Footer Style End ============ */
+
+/* ============ CopyRigth Style End ============ */
+#copyRigthPart {
+  background-color: var(--white);
+  padding: 38px 0;
+}
+
+.footerItem {
+  display: flex;
+  justify-content: end;
+}
+
+.footerItem a {
+  padding: 12px;
+  color: black;
+}
+
+.copyRigth__details {
+  padding-top: 14px;
+}
+
+/* ============ CopyRigth Style End ============ */

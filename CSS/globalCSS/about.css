@@ -1,0 +1,297 @@
+/* ============ Google Fonts Link ============ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+/* ============ Common Css Links ============ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+}
+img {
+  vertical-align: middle;
+}
+ul,
+ol,
+li {
+  list-style: none;
+}
+a,
+span {
+  display: inline-block;
+  text-decoration: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span,
+a,
+p,
+ul,
+li,
+div,
+section,
+nav {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --white: #ffffff;
+  --royal_blue: #2405f2;
+  --dark_blue: #282938;
+  --grey: #f4f6fc;
+  --yellow: #fcd980;
+  --tint_blue: #1c1e53;
+  --accent: #eef4fa;
+  --poppins: 'Poppins', sans-serif;
+  --manrope: 'Manrope', sans-serif;
+}
+
+.heading1 {
+  font-family: var(--poppins);
+  font-size: 54px;
+  font-weight: 600;
+  line-height: 74px;
+}
+
+.heading2 {
+  font-family: var(--poppins);
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 64px;
+}
+
+.heading3 {
+  font-family: var(--poppins);
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 56px;
+}
+
+.heading4 {
+  font-family: var(--poppins);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 56px;
+}
+
+.heading5 {
+  font-family: var(--poppins);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 48px;
+}
+
+.heading6 {
+  font-family: var(--poppins);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 36px;
+}
+
+.label1 {
+  font-family: var(--poppins);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 32px;
+}
+
+.label2 {
+  font-family: var(--poppins);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.body1 {
+  font-family: var(--poppins);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 28px;
+}
+/* ============ Common Css Links ============ */
+
+/* ============ Design Style Start ============ */
+#designPart {
+  padding: 160px 0;
+}
+/* ============ Design Style End ============ */
+
+/* ============ Goal Style End ============ */
+
+.goal__details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 79px;
+  background-color: #f4f5f5;
+  width: 100%;
+}
+
+.goal__img {
+  width: 100%;
+  /*height: auto;*/
+  height: 70vh;
+  display: block;
+  object-fit: cover;
+}
+/* ============ Goal Style End ============ */
+
+/* ============ Process Style End ============ */
+#processPart {
+  padding: 100px 0;
+}
+
+.process__details {
+  color: rgba(40, 41, 56, 0.7);
+  margin-right: 183px;
+}
+
+/* ============ Process Style End ============ */
+
+/* ============ Mission Style End ============ */
+#missionPart {
+  padding: 100px 0;
+  background-color: var(--accent);
+}
+
+.mission__box {
+  padding-bottom: 110px;
+}
+
+.mission__img {
+  width: 100%;
+  /*height: auto;*/
+  height: 60vh;
+  display: block;
+  object-fit: cover;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+/* ============ Mission Style End ============ */
+
+/* ============ FeaturesLogo Style Start ============ */
+#benefitsLogo {
+  padding: 180px 0;
+  background-color: var(--white);
+}
+
+/* ============ FeaturesLogo Style End ============ */
+
+/* ============ FeaturesLogo Style Start ============ */
+#benefitsPart {
+  /*padding: 100px 0;*/
+  background-color: white;
+}
+
+.benefitsBox-modifire {
+  background-color: var(--grey);
+}
+
+/* ============ FeaturesLogo Style End ============ */
+
+/* ============ FeaturesLogo Style End ============ */
+#teamPart {
+  padding: 100px 0;
+}
+
+.teamWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 130px;
+}
+
+/*.teamCard__img {
+  height: 170px;
+  width: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+}*/
+
+.teamWrapper {
+  display: flex;
+  justify-content: center;
+  gap: 4.5rem;
+  
+  background-color: #f0f3fa; 
+  margin-left: 41rem;
+}
+
+.teamCard {
+  background: #fff;
+  padding: 0 4.5rem;
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgb(0 0 0 / 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-inline-size: 245px;
+  aspect-ratio: 3 / 4;
+  padding-top: 65px;
+}
+
+.teamCard__imgBox {
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  inline-size: 270%;
+  max-inline-size: 120px; 
+  box-shadow: 0 4px 15px rgb(0 0 0 / 0.1);
+  position: relative;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.teamCard__imgBox:hover {
+  background: radial-gradient(
+    circle,
+    rgba(80, 0, 255, 0.5) 10%,
+    transparent 80%
+  );
+}
+
+.teamCard__img {
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  inline-size: 100%;
+}
+
+.team__name {
+  margin: 0.5rem 0 0.25rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  font-size: clamp(1rem, 1.8vw, 1.3rem);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 15px;
+}
+
+
+h5 {
+  margin: 0;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+  color: #666;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* ============ FeaturesLogo Style End ============ */

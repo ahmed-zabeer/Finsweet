@@ -1,0 +1,221 @@
+/* ============ Google Fonts Link ============ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+/* ============ Common Css Links ============ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+}
+img {
+  vertical-align: middle;
+}
+ul,
+ol,
+li {
+  list-style: none;
+}
+a,
+span {
+  display: inline-block;
+  text-decoration: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span,
+a,
+p,
+ul,
+li,
+div,
+section,
+nav {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --white: #ffffff;
+  --royal_blue: #2405f2;
+  --dark_blue: #282938;
+  --grey: #f4f6fc;
+  --yellow: #fcd980;
+  --tint_blue: #1c1e53;
+  --accent: #eef4fa;
+  --poppins: 'Poppins', sans-serif;
+  --manrope: 'Manrope', sans-serif;
+}
+
+.heading1 {
+  font-family: var(--poppins);
+  font-size: 54px;
+  font-weight: 600;
+  line-height: 74px;
+}
+
+.heading2 {
+  font-family: var(--poppins);
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 64px;
+}
+
+.heading3 {
+  font-family: var(--poppins);
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 56px;
+}
+
+.heading4 {
+  font-family: var(--poppins);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 56px;
+}
+
+.heading5 {
+  font-family: var(--poppins);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 48px;
+}
+
+.heading6 {
+  font-family: var(--poppins);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 36px;
+}
+
+.label1 {
+  font-family: var(--poppins);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 32px;
+}
+
+.label2 {
+  font-family: var(--poppins);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.body1 {
+  font-family: var(--poppins);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 28px;
+}
+/* ============ Common Css Links ============ */
+
+/* ============ Template-1 Style Start ============ */
+
+#template-1Part {
+  padding: 100px 0;
+}
+
+.readTemp__img {
+  height: 570px;
+  width: 100%;
+  object-fit: cover;
+  margin-bottom: 21px;
+}
+
+.templateImg1 {
+  margin: 0 24px;
+  margin-left: 10px;
+  margin-top: 29px;
+  background: linear-gradient(90deg, #f4ede1, #98b1c6);
+  padding: 30px 36px;
+}
+
+.readTemp__wrapper {
+  padding: 48px 20px;
+  border-bottom: 1px solid rgb(197, 197, 197);
+}
+
+.readTemp__img-1 {
+  height: 80vh;
+  width: 100%;
+  object-fit: cover;
+  margin-bottom: 21px;
+  box-sizing: border-box;
+  padding-top: 30px;
+}
+
+.readTemplateImg1 {
+  /*margin: 0 108px;*/
+  margin-top: 29px;
+  background: linear-gradient(90deg, #f4ede1, #98b1c6);
+  padding: 37px 28px;
+}
+
+.template__ul {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-left: 16px;
+}
+
+/* ============ Template-1 Style End ============ */
+
+/* ============ KeyWords Style Start ============ */
+
+.keywords__child {
+  gap: 32px;
+}
+
+.active {
+  color: var(--royal_blue);
+}
+
+.keywords__child{
+  border-top: 1px solid #1c1e5375;
+  border-bottom: 1px solid #1c1e5375;
+  padding: 20px 0;
+}
+
+/* ============ KeyWords Style End ============ */
+
+/* ============ Build Style Start ============ */
+#buildPart {
+  padding: 120px 0;
+}
+
+.buildWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.build__subTitle {
+  color: #282938;
+  opacity: 0.7;
+  margin-bottom: 6px;
+}
+
+.build__details {
+  color: #1c1e53;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 0 277px;
+  margin-top: 24px;
+}
+/* ============ Build Style End ============ */
